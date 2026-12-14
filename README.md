@@ -1,4 +1,4 @@
-# •𖤖° Antimicrobial Resistance (AMR) Knowledge, Attitude & Practice (KAP) Analysis in R
+# ⌞Antimicrobial Resistance (AMR) Knowledge, Attitude & Practice (KAP) Analysis in R⌝  
 
 An end-to-end reproducible data cleaning, variable recoding, and statistical scoring pipeline in **R** analyzing parental Knowledge, Attitude, and Practice (KAP) toward pediatric antibiotic use and Antimicrobial Resistance.
 
